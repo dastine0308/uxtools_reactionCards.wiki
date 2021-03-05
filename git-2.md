@@ -12,3 +12,28 @@
         </span>
       </p>
     </blockquote>
+ <h2>
+      <strong>4、修改repository name</strong>
+    </h2>
+    <blockquote>
+      <p>
+        <code>
+          <span style="color: rgb(0,0,255);">
+            <span>$ </span>git remote set-url origin [新的URL]    </span>
+        </code>
+      </p>
+      <p>
+        <span style="color: rgb(51,51,51);">將主支修改成新URL(新repository name會產生一個新的URL)</span>
+      </p>
+    </blockquote>
+    <blockquote>
+      <p>
+        <code>
+          <span style="color: rgb(0,0,255);">
+            <span>$ </span>git remote -v    </span>
+        </code>
+      </p>
+      <p>
+        <span style="color: rgb(51,51,51);">查看是否成功修改 repository name</span>
+      </p>
+    </blockquote>
